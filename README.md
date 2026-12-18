@@ -1,59 +1,111 @@
-# RetailApp
+**# Retail Store Management System**
+  A modern, enterprise-style Retail Store Management application built using Angular 22, NgRx, RxJS, TypeScript and Tailwind CSS. 
+  This project demonstrates scalable frontend architecture, centralized state management, reusable components, advanced routing, API integration and reactive programming concepts used in real-world enterprise applications.
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.2.
+**# Project Overview**
+The Retail Store Management System helps store administrators manage products, inventory, orders, customers and suppliers through a centralized dashboard.
+The application provides complete CRUD operations, advanced search, filtering, sorting, pagination and inventory monitoring.
 
-## Development server
+**# Technology Stack**
+	Technology	      Purpose
+	Angular 22    	  Frontend framework
+	TypeScript	      Application development
+	NgRx Store    	  Centralized state management
+	NgRx Effects	    Asynchronous API operations
+	RxJS	            Reactive programming
+	Tailwind CSS  	  Responsive UI styling
+	JSON Server	      Mock REST API
+	Reactive Forms	  Form handling and validation
+	Angular Router	  Navigation and lazy loading
+	Git & GitHub	    Version control
 
-To start a local development server, run:
+	**# Key Features**
+	**1. Dashboard**
+		• Total products, orders and customers.
+		• Revenue summary.
+		• Low-stock alerts.
+		• Recent orders.
+		• Sales overview.
+**	2. Product Management**
+		• Create, read, update and delete products.
+		• Search products by name and SKU.
+		• Filter by category, brand and stock status.
+		• Sort by product name, price and stock.
+		• Pagination.
+		• Product details view.
+		• Low-stock identification.
+**	3. Inventory Management**
+		• Monitor available stock.
+		• Update stock quantities.
+		• Identify low-stock products.
+		• Track inventory status.
+	**4. Order Management**
+		• View and manage customer orders.
+		• Search and filter orders.
+		• Update order status.
+		• Track payment status.
+		• View order details.
+**	5. Customer Management**
+		• Customer CRUD operations.
+		• Search and filter customers.
+		• View customer information.
+		• Track customer order history.
+**	6. Supplier Management**
+		• Manage supplier information.
+		• Associate suppliers with products.
+		• View supplier details.
 
-```bash
-ng serve
-```
+**# Angular Architecture**
+The application follows a feature-based architecture for better maintainability, scalability and separation of concerns.
+Core: Authentication, guards, interceptors and resolvers.
+Shared: Reusable components, pipes and directives.
+Features: Independent business modules.
+Store: Feature-level NgRx state management.
+Services: REST API communication.
+Models: TypeScript interfaces and data structures.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+	**State Management – NgRx**
+	NgRx is used to manage shared application state, particularly for Products and Orders.
+	The application follows the unidirectional data flow:
+	Component → Action → Effect → Service → API → Success/Failure Action → Reducer → Selector → Component
+	**Key concepts:**
+		• Actions
+		• Reducers
+		• Effects
+		• Selectors
+		• Immutable state updates
+		• Loading and error states
+		• Derived state
+	⚡ **RxJS Concepts**
+	Practical implementation of commonly used RxJS operators:
+		• switchMap
+		• mergeMap
+		• concatMap
+		• exhaustMap
+		• debounceTime
+		• distinctUntilChanged
+		• combineLatest
+		• forkJoin
+		• catchError
+		• tap
+		• map
+		• finalize
+		• takeUntilDestroyed
+		• shareReplay
+	🛡️ Routing & HTTP
+	**Angular Routing**
+		• Standalone routing.
+		• Lazy-loaded feature routes.
+		• Functional route guards.
+		• Functional resolvers.
+		• Route parameters.
+		• Query parameters.
+		• Role-based access control.
+		• Wildcard routes.
+**	HTTP Interceptors**
+		• Authentication token handling.
+		• Centralized error handling.
+		• Global loading indicators.
+	
 
-## Code scaffolding
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
