@@ -1,9 +1,10 @@
 import { Component, inject, output } from '@angular/core';
-import {  TranslatePipe } from '@ngx-translate/core';
+import { TranslatePipe } from '@ngx-translate/core';
 import { TranslationService } from '../../services/translation-service';
 import { FormsModule, NgForm } from '@angular/forms';
 import { ILogin } from '../../models/login';
 import { LoginService } from '../../services/login-service';
+import { Router } from '@angular/router';
 
 
 @Component({
@@ -16,12 +17,11 @@ export class Login {
 
   translation_service$ = inject(TranslationService);
   login_service$ = inject(LoginService);
-
+  router = inject(Router);
 
   username: string = '';
   password: string = '';
-  errorMessage : string = '';
-  loginSuccess =  output<boolean>();
+  errorMessage: string = '';
 
   loginOOBJ: ILogin = {
     username: '',
@@ -40,13 +40,16 @@ export class Login {
     }
     let result = this.login_service$.processLogin(payload);
 
-    if(!result.ok){
+    if (!result.ok) {
       this.errorMessage = result.result;
       return;
     }
-
-    this.emitSuccess();
-
+    
+    this.router.navigate(['/dashboard'])
+    // .then(
+    //   (navigated) => console.log('Login Success', navigated),
+    //   (err) => console.error('navigation error:', err)
+    // );
   }
 
   resetForm() {
@@ -56,8 +59,5 @@ export class Login {
     }
   }
 
-  emitSuccess(){
-    this.loginSuccess.emit(true);
-  }
 
 }

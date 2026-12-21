@@ -12,8 +12,4 @@ export class PageNotFound {
 
   imgUrl = IMAGES['404_Error_Page'];
 
-  constructor(){
-    console.log(this.imgUrl);
-  }
-
 }
