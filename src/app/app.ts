@@ -1,12 +1,24 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component, inject, signal } from '@angular/core';
+import { Router, RouterOutlet } from '@angular/router';
+import { Login } from './shared/components/login/login';
 
 @Component({
-  imports: [RouterOutlet],
+  imports: [Login, RouterOutlet],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
 })
 export class App {
-  protected readonly title = signal('retail-app');
+  showLogin = true;
+  router = inject(Router);
+  loginSuccess(e: boolean) {
+    if (e) {
+      this.showLogin = false;
+      this.navigateToDashBoard();
+    }
+  }
+
+  navigateToDashBoard() {
+    this.router.navigate(['/dashboard']);
+  }
 }

@@ -1,4 +1,3 @@
-
 {
   "products": [
     {
@@ -15,7 +14,10 @@
       "status": "active",
       "supplierId": 501,
       "rating": 4.8,
-      "tags": ["premium", "smartphone"],
+      "tags": [
+        "premium",
+        "smartphone"
+      ],
       "createdAt": "2026-11-10",
       "updatedAt": "2026-12-01"
     },
@@ -33,7 +35,10 @@
       "status": "active",
       "supplierId": 502,
       "rating": 4.6,
-      "tags": ["premium", "smartphone"],
+      "tags": [
+        "premium",
+        "smartphone"
+      ],
       "createdAt": "2026-11-15",
       "updatedAt": "2026-12-05"
     },
@@ -51,7 +56,10 @@
       "status": "active",
       "supplierId": 503,
       "rating": 4.7,
-      "tags": ["laptop", "business"],
+      "tags": [
+        "laptop",
+        "business"
+      ],
       "createdAt": "2026-10-20",
       "updatedAt": "2026-12-02"
     },
@@ -69,7 +77,10 @@
       "status": "active",
       "supplierId": 504,
       "rating": 4.5,
-      "tags": ["audio", "wireless"],
+      "tags": [
+        "audio",
+        "wireless"
+      ],
       "createdAt": "2026-09-18",
       "updatedAt": "2026-12-08"
     },
@@ -87,7 +98,9 @@
       "status": "active",
       "supplierId": 505,
       "rating": 4.4,
-      "tags": ["accessories"],
+      "tags": [
+        "accessories"
+      ],
       "createdAt": "2026-10-05",
       "updatedAt": "2026-12-03"
     },
@@ -105,7 +118,10 @@
       "status": "active",
       "supplierId": 501,
       "rating": 4.9,
-      "tags": ["laptop", "premium"],
+      "tags": [
+        "laptop",
+        "premium"
+      ],
       "createdAt": "2026-11-20",
       "updatedAt": "2026-12-10"
     },
@@ -123,7 +139,10 @@
       "status": "active",
       "supplierId": 503,
       "rating": 4.2,
-      "tags": ["laptop", "office"],
+      "tags": [
+        "laptop",
+        "office"
+      ],
       "createdAt": "2026-09-12",
       "updatedAt": "2026-12-12"
     },
@@ -141,7 +160,10 @@
       "status": "active",
       "supplierId": 501,
       "rating": 4.7,
-      "tags": ["audio", "wireless"],
+      "tags": [
+        "audio",
+        "wireless"
+      ],
       "createdAt": "2026-10-15",
       "updatedAt": "2026-12-11"
     },
@@ -159,7 +181,10 @@
       "status": "active",
       "supplierId": 502,
       "rating": 4.5,
-      "tags": ["television", "4k"],
+      "tags": [
+        "television",
+        "4k"
+      ],
       "createdAt": "2026-08-10",
       "updatedAt": "2026-12-09"
     },
@@ -177,7 +202,10 @@
       "status": "active",
       "supplierId": 506,
       "rating": 4.6,
-      "tags": ["camera", "photography"],
+      "tags": [
+        "camera",
+        "photography"
+      ],
       "createdAt": "2026-10-25",
       "updatedAt": "2026-12-06"
     },
@@ -195,7 +223,10 @@
       "status": "active",
       "supplierId": 504,
       "rating": 4.3,
-      "tags": ["audio", "speaker"],
+      "tags": [
+        "audio",
+        "speaker"
+      ],
       "createdAt": "2026-07-15",
       "updatedAt": "2026-12-07"
     },
@@ -213,7 +244,10 @@
       "status": "active",
       "supplierId": 505,
       "rating": 4.4,
-      "tags": ["accessories", "charging"],
+      "tags": [
+        "accessories",
+        "charging"
+      ],
       "createdAt": "2026-08-21",
       "updatedAt": "2026-12-04"
     },
@@ -231,7 +265,10 @@
       "status": "active",
       "supplierId": 507,
       "rating": 4.5,
-      "tags": ["monitor", "office"],
+      "tags": [
+        "monitor",
+        "office"
+      ],
       "createdAt": "2026-10-02",
       "updatedAt": "2026-12-13"
     },
@@ -249,7 +286,10 @@
       "status": "active",
       "supplierId": 505,
       "rating": 4.2,
-      "tags": ["keyboard", "accessories"],
+      "tags": [
+        "keyboard",
+        "accessories"
+      ],
       "createdAt": "2026-09-25",
       "updatedAt": "2026-12-02"
     },
@@ -267,19 +307,43 @@
       "status": "inactive",
       "supplierId": 506,
       "rating": 4.6,
-      "tags": ["camera", "action"],
+      "tags": [
+        "camera",
+        "action"
+      ],
       "createdAt": "2026-07-10",
       "updatedAt": "2026-12-14"
     }
   ],
   "categories": [
-    { "id": 1, "name": "Electronics" },
-    { "id": 2, "name": "Computers" },
-    { "id": 3, "name": "Audio" },
-    { "id": 4, "name": "Accessories" },
-    { "id": 5, "name": "Televisions" },
-    { "id": 6, "name": "Cameras" },
-    { "id": 7, "name": "Monitors" }
+    {
+      "id": 1,
+      "name": "Electronics"
+    },
+    {
+      "id": 2,
+      "name": "Computers"
+    },
+    {
+      "id": 3,
+      "name": "Audio"
+    },
+    {
+      "id": 4,
+      "name": "Accessories"
+    },
+    {
+      "id": 5,
+      "name": "Televisions"
+    },
+    {
+      "id": 6,
+      "name": "Cameras"
+    },
+    {
+      "id": 7,
+      "name": "Monitors"
+    }
   ],
   "customers": [
     {

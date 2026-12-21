@@ -1,0 +1,17 @@
+{
+    "LOGIN": {
+        "TITLE": "Welcome Back",
+        "SUBTITLE": "Please sign in to your account",
+        "USERNAME": "Username",
+        "USERNAME_PLACEHOLDER": "Enter your username",
+        "PASSWORD": "Password",
+        "PASSWORD_PLACEHOLDER": "Enter your password",
+        "BUTTON_LOGIN": "Login",
+        "BUTTON_RESET": "Reset",
+        "LANGUAGE_LABEL": "EN / FR",
+        "SWITCH_LANGUAGE": "Switch language",
+        "ERROR_USERNAME": "Username does not exist ",
+        "ERROR_PASSWORD": "Password Mismatch",
+        "SUCCESS": "Login Successful"
+    }
+}

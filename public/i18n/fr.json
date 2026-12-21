@@ -1,0 +1,17 @@
+{
+    "LOGIN": {
+        "TITLE": "Bon retour",
+        "SUBTITLE": "Veuillez vous connecter à votre compte",
+        "USERNAME": "Nom d'utilisateur",
+        "USERNAME_PLACEHOLDER": "Entrez votre nom d'utilisateur",
+        "PASSWORD": "Mot de passe",
+        "PASSWORD_PLACEHOLDER": "Entrez votre mot de passe",
+        "BUTTON_LOGIN": "Connexion",
+        "BUTTON_RESET": "Réinitialiser",
+        "LANGUAGE_LABEL": "FR / EN",
+        "SWITCH_LANGUAGE": "Changer de langue",
+        "ERROR_USERNAME": "Le nom d'utilisateur n'existe pas",
+        "ERROR_PASSWORD": "Les mots de passe ne correspondent pas",
+        "SUCCESS": "Connexion réussie"
+    }
+}

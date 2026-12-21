@@ -1,4 +1,7 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { TranslationService } from '../../services/translation-service';
+import { TranslatePipe } from '@ngx-translate/core';
+
 
 @Component({
   imports: [],
@@ -6,4 +9,7 @@ import { Component } from '@angular/core';
   styleUrl: './header.css',
   templateUrl: './header.html',
 })
-export class Header {}
+export class Header {
+
+ 
+}

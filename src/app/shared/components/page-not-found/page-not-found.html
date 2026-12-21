@@ -1,1 +1,31 @@
-<p>page-not-found works!</p>
+<div class="relative min-h-screen w-full overflow-hidden flex flex-col justify-between p-6 sm:p-10">
+    <!-- Full-page image -->
+    <img [src]="imgUrl" alt="404 page not found puppy"
+        class="absolute inset-0 h-full w-full object-cover object-center" />
+
+    <!-- Soft white & turquoise scrim for contrast -->
+    <div class="absolute inset-0 bg-gradient-to-b from-white/80 via-teal-50/45 to-cyan-950/65" aria-hidden="true"></div>
+
+    <!-- Top message -->
+    <div class="relative z-10 mx-auto max-w-2xl text-center pt-4 sm:pt-8">
+        <p class="text-sm font-bold tracking-widest uppercase text-teal-700">
+            Error 404
+        </p>
+
+        <h1 class="text-4xl sm:text-6xl font-extrabold text-gray-900 mt-2">
+            Page Not Found
+        </h1>
+
+        <p class="text-gray-700 mt-3 max-w-md mx-auto text-base sm:text-lg font-medium">
+            Even this puppy checked every corner and could not find the page you were looking for.
+        </p>
+    </div>
+
+    <!-- Bottom CTA -->
+    <div class="relative z-10 mx-auto w-full max-w-md pb-2">
+        <a routerLink="/login"
+            class="inline-flex items-center justify-center w-full py-4 px-8 rounded-xl bg-teal-500 hover:bg-teal-600 active:bg-teal-700 text-white text-lg font-bold shadow-xl transition cursor-pointer">
+            Go Back Home
+        </a>
+    </div>
+</div>
