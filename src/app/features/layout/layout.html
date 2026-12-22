@@ -1,0 +1,57 @@
+<!-- Fixed Top Header -->
+<app-header
+    class="fixed top-0 z-40 w-full border-b border-gray-200 bg-white text-gray-900 dark:border-gray-800 dark:bg-gray-950 dark:text-white"></app-header>
+
+<!-- Non-collapsible Flowbite Sidebar -->
+<aside aria-label="Sidebar"
+    class="fixed top-14 left-0 z-30 h-[calc(100vh-3.5rem)] w-40 border-r border-gray-200 bg-white text-gray-900 dark:border-gray-800 dark:bg-gray-950 dark:text-white">
+    <div class="h-full overflow-y-auto px-2 py-4">
+        <ul class="space-y-1.5 text-sm font-medium">
+            <li>
+                <a routerLink="/dashboard" #dashboardNav="routerLinkActive"
+                    routerLinkActive="border-l-2 border-teal-500 bg-teal-50 text-teal-800 dark:border-teal-400 dark:bg-teal-950/60 dark:text-teal-300"
+                    class="group flex items-center justify-between rounded-r-lg px-2.5 py-2 text-gray-700 transition-colors hover:bg-gray-100 hover:text-gray-950 dark:text-gray-300 dark:hover:bg-gray-900 dark:hover:text-white">
+                    <span>Dashboard</span>
+                    @if (dashboardNav.isActive) {
+                    <span aria-hidden="true" class="h-2 w-2 shrink-0 rounded-full bg-teal-500 dark:bg-teal-400"></span>
+                    }
+                </a>
+            </li>
+            <li>
+                <a routerLink="/products" #productsNav="routerLinkActive"
+                    routerLinkActive="border-l-2 border-teal-500 bg-teal-50 text-teal-800 dark:border-teal-400 dark:bg-teal-950/60 dark:text-teal-300"
+                    class="group flex items-center justify-between rounded-r-lg px-2.5 py-2 text-gray-700 transition-colors hover:bg-gray-100 hover:text-gray-950 dark:text-gray-300 dark:hover:bg-gray-900 dark:hover:text-white">
+                    <span>Products</span>
+                    @if (productsNav.isActive) {
+                    <span aria-hidden="true" class="h-2 w-2 shrink-0 rounded-full bg-teal-500 dark:bg-teal-400"></span>
+                    }
+                </a>
+            </li>
+            <li>
+                <a routerLink="/orders" #ordersNav="routerLinkActive"
+                    routerLinkActive="border-l-2 border-teal-500 bg-teal-50 text-teal-800 dark:border-teal-400 dark:bg-teal-950/60 dark:text-teal-300"
+                    class="group flex items-center justify-between rounded-r-lg px-2.5 py-2 text-gray-700 transition-colors hover:bg-gray-100 hover:text-gray-950 dark:text-gray-300 dark:hover:bg-gray-900 dark:hover:text-white">
+                    <span>Orders</span>
+                    @if (ordersNav.isActive) {
+                    <span aria-hidden="true" class="h-2 w-2 shrink-0 rounded-full bg-teal-500 dark:bg-teal-400"></span>
+                    }
+                </a>
+            </li>
+            <li>
+                <a routerLink="/customers" #customersNav="routerLinkActive"
+                    routerLinkActive="border-l-2 border-teal-500 bg-teal-50 text-teal-800 dark:border-teal-400 dark:bg-teal-950/60 dark:text-teal-300"
+                    class="group flex items-center justify-between rounded-r-lg px-2.5 py-2 text-gray-700 transition-colors hover:bg-gray-100 hover:text-gray-950 dark:text-gray-300 dark:hover:bg-gray-900 dark:hover:text-white">
+                    <span>Customers</span>
+                    @if (customersNav.isActive) {
+                    <span aria-hidden="true" class="h-2 w-2 shrink-0 rounded-full bg-teal-500 dark:bg-teal-400"></span>
+                    }
+                </a>
+            </li>
+        </ul>
+    </div>
+</aside>
+
+<main
+    class="min-h-screen bg-gray-50 p-4 pt-20 text-gray-900 transition-all duration-300 sm:ml-40 dark:bg-gray-900 dark:text-gray-100">
+    <router-outlet></router-outlet>
+</main>

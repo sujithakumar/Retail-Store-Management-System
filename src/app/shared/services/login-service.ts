@@ -1,4 +1,4 @@
-import { inject, Service } from '@angular/core';
+import { inject, Service, signal } from '@angular/core';
 import { ApiService } from '../../core/services/api-service';
 import { ILogin, LoginResult } from '../models/login';
 
@@ -6,7 +6,9 @@ import { ILogin, LoginResult } from '../models/login';
 export class LoginService {
 
     private readonly USERNAME = 'admin';
-    private readonly PASSWORD = 'admin@123';
+    private readonly PASSWORD = 'admin';
+    isLoggedIn = signal(false);
+    loggedInUser = signal<string>('')
 
     check(inpUser: string, inpPass: string): LoginResult {
         if (inpUser !== this.USERNAME) {
@@ -15,11 +17,16 @@ export class LoginService {
         if (inpPass !== this.PASSWORD) {
             return { ok: false, result: 'LOGIN.ERROR_PASSWORD' };
         }
+        this.loggedInUser.set(inpUser);
         return { ok: true, result: 'LOGIN.SUCCESS' };
     }
 
     processLogin(payload: ILogin): LoginResult {
         return this.check(payload.username, payload.password);
+    }
+
+    setLoggedIn(value: boolean){
+         this.isLoggedIn.set(value);
     }
 
 }

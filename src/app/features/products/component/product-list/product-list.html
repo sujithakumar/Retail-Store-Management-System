@@ -1,0 +1,95 @@
+<section class="table-shell">
+    <div class="table-header">
+        <div>
+            <h2 class="table-title">Products Inventory</h2>
+            <p class="table-subtitle">Showing {{ products().length }} items</p>
+        </div>
+    </div>
+
+    <div class="relative overflow-x-auto">
+        <table class="w-full text-gray-600 dark:text-gray-300 text-sm text-left">
+            <thead
+                class="bg-gray-50/90 dark:bg-gray-900/80 border-gray-200 dark:border-gray-800 border-b text-gray-500 dark:text-gray-400 text-xs uppercase">
+                <tr>
+                    <th scope="col" class="px-5 py-3.5">
+                        <button type="button" class="sort-btn">
+                            <span>Product</span>
+                            <span class="sort-arrows">▲▼</span>
+                        </button>
+                    </th>
+                    <th scope="col" class="px-5 py-3.5">
+                        <button type="button" class="sort-btn">
+                            <span>SKU</span>
+                            <span class="sort-arrows">▲▼</span>
+                        </button>
+                    </th>
+                    <th scope="col" class="px-5 py-3.5">
+                        <button type="button" class="sort-btn">
+                            <span>Brand</span>
+                            <span class="sort-arrows">▲▼</span>
+                        </button>
+                    </th>
+                    <th scope="col" class="px-5 py-3.5">
+                        <button type="button" class="sort-btn">
+                            <span>Price</span>
+                            <span class="sort-arrows">▲▼</span>
+                        </button>
+                    </th>
+                    <th scope="col" class="px-5 py-3.5">
+                        <button type="button" class="sort-btn">
+                            <span>Stock</span>
+                            <span class="sort-arrows">▲▼</span>
+                        </button>
+                    </th>
+                    <th scope="col" class="px-5 py-3.5">
+                        <button type="button" class="sort-btn">
+                            <span>Status</span>
+                            <span class="sort-arrows">▲▼</span>
+                        </button>
+                    </th>
+                    <th scope="col" class="px-5 py-3.5 text-right">Action</th>
+                </tr>
+            </thead>
+
+            <tbody class="divide-y divide-gray-100 dark:divide-gray-800/80">
+                @for (item of products(); track item.id) {
+                <tr class="bg-white hover:bg-teal-50/40 dark:bg-gray-950 dark:hover:bg-gray-900/70 transition-colors">
+                    <td class="px-5 py-4">
+                        <div class="font-semibold text-gray-900 dark:text-white">{{ item.name }}</div>
+                        <div class="text-gray-500 dark:text-gray-400 text-xs line-clamp-1">{{ item.description }}</div>
+                    </td>
+                    <td class="px-5 py-4 font-mono text-gray-700 dark:text-gray-300 text-xs whitespace-nowrap">
+                        {{ item.sku }}
+                    </td>
+                    <td class="px-5 py-4 font-medium text-gray-800 dark:text-gray-200 whitespace-nowrap">
+                        {{ item.brand }}
+                    </td>
+                    <td class="px-5 py-4 font-semibold tabular-nums text-gray-900 dark:text-white whitespace-nowrap">
+                        {{ item.price | currency:'USD':'symbol':'1.0-0' }}
+                    </td>
+                    <td class="px-5 py-4 tabular-nums whitespace-nowrap">
+                        <span class="stock-pill" [ngClass]="{
+                  'stock-pill--out': item.stock === 0,
+                  'stock-pill--low': item.stock > 0 && item.stock <= item.minStock,
+                  'stock-pill--ok': item.stock > item.minStock
+                }">
+                            {{ item.stock === 0 ? 'Out of stock' : item.stock + ' units' }}
+                        </span>
+                    </td>
+                    <td class="px-5 py-4 whitespace-nowrap">
+                        <span class="status-badge"
+                            [ngClass]="item.status === 'active' ? 'status-badge--active' : 'status-badge--inactive'">
+                            {{ item.status }}
+                        </span>
+                    </td>
+                    <td class="px-5 py-4 text-right whitespace-nowrap">
+                        <button type="button" class="view-btn">
+                            View
+                        </button>
+                    </td>
+                </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</section>

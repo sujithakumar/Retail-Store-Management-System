@@ -4,9 +4,9 @@ import { inject, Service } from '@angular/core';
 @Service()
 export class ApiService {
 
-    private readonly BASE_URL = "http://localhost:3000/";
+    private http$ = inject(HttpClient);
 
-    http$ = inject(HttpClient);
-
-    
+    get<T>(url: string) {
+        return this.http$.get<T>(url);
+    }
 }

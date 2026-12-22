@@ -1,0 +1,77 @@
+<header
+  class="sticky top-0 z-30 border-b border-slate-200/80 bg-white/95 backdrop-blur dark:border-slate-800 dark:bg-slate-950/95">
+  <div class="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+    <!-- Brand -->
+    <a routerLink="/dashboard" class="flex shrink-0 items-center gap-2.5 focus:outline-none">
+      <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-teal-600 text-white shadow-sm">
+        <svg class="h-5 w-5" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M3 7.5 12 3l9 4.5M4.5 10.5V18a1.5 1.5 0 0 0 1.5 1.5h12A1.5 1.5 0 0 0 19.5 18v-7.5" />
+        </svg>
+      </span>
+      <span class="text-base font-semibold tracking-tight text-slate-900 dark:text-white">
+        RetailApp
+      </span>
+    </a>
+
+    <!-- Search Bar -->
+    <div class="hidden flex-1 max-w-md md:block">
+      <label for="app-header-search" class="sr-only">Search</label>
+      <div class="relative">
+        <div class="pointer-events-none absolute inset-y-0 inset-s-0 flex items-center ps-3.5">
+          <svg class="h-4 w-4 text-slate-400 dark:text-slate-500" aria-hidden="true" fill="none" viewBox="0 0 20 20">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="m19 19-4-4m0-7A7 7 0 1 1 1 8a7 7 0 0 1 14 0Z" />
+          </svg>
+        </div>
+        <input id="app-header-search" type="search" placeholder="Search products, orders, SKUs..."
+          class="block w-full rounded-lg border border-slate-200 bg-slate-50/80 py-2 ps-10 pe-4 text-sm text-slate-900 placeholder-slate-400 transition focus:border-teal-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-teal-500/20 dark:border-slate-700 dark:bg-slate-900 dark:text-white dark:placeholder-slate-500 dark:focus:border-teal-400 dark:focus:ring-teal-400/20" />
+      </div>
+    </div>
+
+    <!-- Actions: Theme Toggle, Welcome, Logout -->
+    <div class="flex shrink-0 items-center gap-2.5 sm:gap-3.5">
+      <button type="button" data-theme-toggle aria-label="Toggle theme"
+        class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-600 transition hover:border-teal-300 hover:bg-teal-50/60 hover:text-teal-700 focus:outline-none focus:ring-2 focus:ring-teal-500/30 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-teal-600 dark:hover:bg-slate-800 dark:hover:text-teal-300">
+        <svg class="h-4 w-4 dark:hidden" aria-hidden="true" fill="currentColor" viewBox="0 0 20 20">
+          <path d="M17.293 13.293A8 8 0 0 1 6.707 2.707a8.001 8.001 0 1 0 10.586 10.586Z" />
+        </svg>
+        <svg class="hidden h-4 w-4 dark:block" aria-hidden="true" fill="currentColor" viewBox="0 0 20 20">
+          <path fill-rule="evenodd" clip-rule="evenodd"
+            d="M10 2a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1Zm4 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0Zm-.464 4.95.707.707a1 1 0 0 0 1.414-1.414l-.707-.707a1 1 0 0 0-1.414 1.414Zm2.12-10.607a1 1 0 0 1 0 1.414l-.706.707a1 1 0 1 1-1.414-1.414l.707-.707a1 1 0 0 1 1.414 0ZM17 11a1 1 0 1 0 0-2h-1a1 1 0 1 0 0 2h1Zm-7 4a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0v-1a1 1 0 0 1 1-1ZM5.05 6.464A1 1 0 1 0 6.465 5.05l-.708-.707a1 1 0 0 0-1.414 1.414l.707.707Zm1.414 8.486-.707.707a1 1 0 0 1-1.414-1.414l.707-.707a1 1 0 0 1 1.414 1.414ZM4 11a1 1 0 1 0 0-2H3a1 1 0 0 0 0 2h1Z" />
+        </svg>
+      </button>
+
+      <div class="hidden h-5 w-px bg-slate-200 dark:bg-slate-800 sm:block"></div>
+
+      <p class="hidden text-sm text-slate-600 dark:text-slate-300 sm:block">
+        Welcome, <span class="font-semibold text-slate-900 dark:text-white">{{ username() | titlecase}}</span>
+      </p>
+
+      <button type="button" data-logout-btn routerLink='/login' (click)="logout()"
+        class="inline-flex items-center gap-1.5 rounded-lg border border-teal-200 bg-teal-50 px-3.5 py-2 text-sm font-medium text-teal-800 transition hover:bg-teal-600 hover:border-teal-600 hover:text-white focus:outline-none focus:ring-2 focus:ring-teal-500/30 dark:border-teal-800/70 dark:bg-teal-950/60 dark:text-teal-200 dark:hover:bg-teal-600 dark:hover:text-white">
+        <svg class="h-4 w-4" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+          stroke-width="1.8">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M15.75 9V5.25A2.25 2.25 0 0 0 13.5 3h-6a2.25 2.25 0 0 0-2.25 2.25v13.5A2.25 2.25 0 0 0 7.5 21h6a2.25 2.25 0 0 0 2.25-2.25V15m3 0 3-3m0 0-3-3m3 3H9" />
+        </svg>
+        <span>Logout</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Search Row -->
+  <div class="border-t border-slate-100 px-4 py-2.5 dark:border-slate-800/80 md:hidden">
+    <label for="app-header-search-mobile" class="sr-only">Search</label>
+    <div class="relative">
+      <div class="pointer-events-none absolute inset-y-0 inset-s-0 flex items-center ps-3">
+        <svg class="h-4 w-4 text-slate-400" aria-hidden="true" fill="none" viewBox="0 0 20 20">
+          <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="m19 19-4-4m0-7A7 7 0 1 1 1 8a7 7 0 0 1 14 0Z" />
+        </svg>
+      </div>
+      <input id="app-header-search-mobile" type="search" placeholder="Search..."
+        class="block w-full rounded-lg border border-slate-200 bg-slate-50 py-1.5 ps-9 pe-3 text-sm text-slate-900 placeholder-slate-400 focus:border-teal-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-teal-500/20 dark:border-slate-700 dark:bg-slate-900 dark:text-white" />
+    </div>
+  </div>
+</header>
