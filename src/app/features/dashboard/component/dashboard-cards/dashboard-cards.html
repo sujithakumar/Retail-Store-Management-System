@@ -1,0 +1,22 @@
+<div class="cards-grid">
+    @for (item of cardData(); track item.id) {
+    <div class="stat-card" [ngClass]="'stat-card--' + item.bg_color">
+        <div class="stat-card__top">
+            <span class="stat-card__icon" [ngClass]="'icon-bg--' + item.bg_color">
+                <ng-icon [name]="item.icon" class="size-6" />
+            </span>
+
+            <span class="stat-card__fwd">
+                <ng-icon [name]="fwdIcon" class="size-5" />
+            </span>
+        </div>
+
+        <p class="stat-card__title">
+            {{ item.title }}
+        </p>
+        <p class="stat-card__count">
+            {{ item.count }}
+        </p>
+    </div>
+    }
+</div>

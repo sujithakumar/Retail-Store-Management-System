@@ -44,12 +44,14 @@ export class Login {
       this.errorMessage = result.result;
       return;
     }
-    
+
     this.router.navigate(['/dashboard'])
-    // .then(
-    //   (navigated) => console.log('Login Success', navigated),
-    //   (err) => console.error('navigation error:', err)
-    // );
+      .then(
+        (navigated) => {
+          this.login_service$.setLoggedIn(true);
+        }
+        //   (err) => console.error('navigation error:', err)
+      );
   }
 
   resetForm() {
