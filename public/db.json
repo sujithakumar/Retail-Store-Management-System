@@ -1,0 +1,602 @@
+{
+  "products": [
+    {
+      "id": 101,
+      "name": "iPhone 16 Pro",
+      "sku": "APL-IP16P-256",
+      "description": "Apple smartphone with 256GB storage",
+      "categoryId": 1,
+      "brand": "Apple",
+      "price": 1199,
+      "costPrice": 950,
+      "stock": 25,
+      "minStock": 10,
+      "status": "active",
+      "supplierId": 501,
+      "rating": 4.8,
+      "tags": [
+        "premium",
+        "smartphone"
+      ],
+      "createdAt": "2026-11-10",
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "id": 102,
+      "name": "Samsung Galaxy S25",
+      "sku": "SAM-S25-128",
+      "description": "Samsung flagship smartphone",
+      "categoryId": 1,
+      "brand": "Samsung",
+      "price": 999,
+      "costPrice": 780,
+      "stock": 8,
+      "minStock": 10,
+      "status": "active",
+      "supplierId": 502,
+      "rating": 4.6,
+      "tags": [
+        "premium",
+        "smartphone"
+      ],
+      "createdAt": "2026-11-15",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": 103,
+      "name": "Dell XPS 15",
+      "sku": "DEL-XPS15-512",
+      "description": "High performance laptop",
+      "categoryId": 2,
+      "brand": "Dell",
+      "price": 1899,
+      "costPrice": 1500,
+      "stock": 15,
+      "minStock": 5,
+      "status": "active",
+      "supplierId": 503,
+      "rating": 4.7,
+      "tags": [
+        "laptop",
+        "business"
+      ],
+      "createdAt": "2026-10-20",
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": 104,
+      "name": "Sony WH-1000XM5",
+      "sku": "SNY-WH1000XM5",
+      "description": "Wireless noise cancelling headphones",
+      "categoryId": 3,
+      "brand": "Sony",
+      "price": 349,
+      "costPrice": 250,
+      "stock": 4,
+      "minStock": 8,
+      "status": "active",
+      "supplierId": 504,
+      "rating": 4.5,
+      "tags": [
+        "audio",
+        "wireless"
+      ],
+      "createdAt": "2026-09-18",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": 105,
+      "name": "Logitech MX Master 3S",
+      "sku": "LOG-MX3S",
+      "description": "Wireless productivity mouse",
+      "categoryId": 4,
+      "brand": "Logitech",
+      "price": 99,
+      "costPrice": 60,
+      "stock": 50,
+      "minStock": 10,
+      "status": "active",
+      "supplierId": 505,
+      "rating": 4.4,
+      "tags": [
+        "accessories"
+      ],
+      "createdAt": "2026-10-05",
+      "updatedAt": "2026-12-03"
+    },
+    {
+      "id": 106,
+      "name": "Apple MacBook Pro M4",
+      "sku": "APL-MBP-M4",
+      "description": "Apple laptop with M4 processor",
+      "categoryId": 2,
+      "brand": "Apple",
+      "price": 2499,
+      "costPrice": 2050,
+      "stock": 12,
+      "minStock": 5,
+      "status": "active",
+      "supplierId": 501,
+      "rating": 4.9,
+      "tags": [
+        "laptop",
+        "premium"
+      ],
+      "createdAt": "2026-11-20",
+      "updatedAt": "2026-12-10"
+    },
+    {
+      "id": 107,
+      "name": "HP Pavilion 14",
+      "sku": "HP-PAV14",
+      "description": "Everyday productivity laptop",
+      "categoryId": 2,
+      "brand": "HP",
+      "price": 799,
+      "costPrice": 620,
+      "stock": 0,
+      "minStock": 5,
+      "status": "active",
+      "supplierId": 503,
+      "rating": 4.2,
+      "tags": [
+        "laptop",
+        "office"
+      ],
+      "createdAt": "2026-09-12",
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 108,
+      "name": "Apple AirPods Pro 2",
+      "sku": "APL-APP2",
+      "description": "Wireless earbuds with active noise cancellation",
+      "categoryId": 3,
+      "brand": "Apple",
+      "price": 249,
+      "costPrice": 170,
+      "stock": 30,
+      "minStock": 10,
+      "status": "active",
+      "supplierId": 501,
+      "rating": 4.7,
+      "tags": [
+        "audio",
+        "wireless"
+      ],
+      "createdAt": "2026-10-15",
+      "updatedAt": "2026-12-11"
+    },
+    {
+      "id": 109,
+      "name": "Samsung 4K Smart TV",
+      "sku": "SAM-TV55",
+      "description": "55 inch 4K UHD Smart Television",
+      "categoryId": 5,
+      "brand": "Samsung",
+      "price": 899,
+      "costPrice": 680,
+      "stock": 7,
+      "minStock": 8,
+      "status": "active",
+      "supplierId": 502,
+      "rating": 4.5,
+      "tags": [
+        "television",
+        "4k"
+      ],
+      "createdAt": "2026-08-10",
+      "updatedAt": "2026-12-09"
+    },
+    {
+      "id": 110,
+      "name": "Canon EOS R50",
+      "sku": "CAN-EOSR50",
+      "description": "Mirrorless digital camera",
+      "categoryId": 6,
+      "brand": "Canon",
+      "price": 679,
+      "costPrice": 510,
+      "stock": 18,
+      "minStock": 5,
+      "status": "active",
+      "supplierId": 506,
+      "rating": 4.6,
+      "tags": [
+        "camera",
+        "photography"
+      ],
+      "createdAt": "2026-10-25",
+      "updatedAt": "2026-12-06"
+    },
+    {
+      "id": 111,
+      "name": "JBL Flip 6",
+      "sku": "JBL-FLIP6",
+      "description": "Portable Bluetooth speaker",
+      "categoryId": 3,
+      "brand": "JBL",
+      "price": 129,
+      "costPrice": 80,
+      "stock": 45,
+      "minStock": 10,
+      "status": "active",
+      "supplierId": 504,
+      "rating": 4.3,
+      "tags": [
+        "audio",
+        "speaker"
+      ],
+      "createdAt": "2026-07-15",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": 112,
+      "name": "Anker PowerCore 20K",
+      "sku": "ANK-PC20K",
+      "description": "20000mAh portable power bank",
+      "categoryId": 4,
+      "brand": "Anker",
+      "price": 59,
+      "costPrice": 35,
+      "stock": 65,
+      "minStock": 15,
+      "status": "active",
+      "supplierId": 505,
+      "rating": 4.4,
+      "tags": [
+        "accessories",
+        "charging"
+      ],
+      "createdAt": "2026-08-21",
+      "updatedAt": "2026-12-04"
+    },
+    {
+      "id": 113,
+      "name": "LG UltraWide Monitor",
+      "sku": "LG-UW34",
+      "description": "34 inch ultrawide productivity monitor",
+      "categoryId": 7,
+      "brand": "LG",
+      "price": 599,
+      "costPrice": 430,
+      "stock": 9,
+      "minStock": 10,
+      "status": "active",
+      "supplierId": 507,
+      "rating": 4.5,
+      "tags": [
+        "monitor",
+        "office"
+      ],
+      "createdAt": "2026-10-02",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": 114,
+      "name": "Logitech K380 Keyboard",
+      "sku": "LOG-K380",
+      "description": "Multi-device wireless keyboard",
+      "categoryId": 4,
+      "brand": "Logitech",
+      "price": 49,
+      "costPrice": 28,
+      "stock": 32,
+      "minStock": 10,
+      "status": "active",
+      "supplierId": 505,
+      "rating": 4.2,
+      "tags": [
+        "keyboard",
+        "accessories"
+      ],
+      "createdAt": "2026-09-25",
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": 115,
+      "name": "GoPro Hero 13",
+      "sku": "GOP-H13",
+      "description": "Action camera with advanced stabilization",
+      "categoryId": 6,
+      "brand": "GoPro",
+      "price": 399,
+      "costPrice": 290,
+      "stock": 0,
+      "minStock": 5,
+      "status": "inactive",
+      "supplierId": 506,
+      "rating": 4.6,
+      "tags": [
+        "camera",
+        "action"
+      ],
+      "createdAt": "2026-07-10",
+      "updatedAt": "2026-12-14"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Electronics"
+    },
+    {
+      "id": 2,
+      "name": "Computers"
+    },
+    {
+      "id": 3,
+      "name": "Audio"
+    },
+    {
+      "id": 4,
+      "name": "Accessories"
+    },
+    {
+      "id": 5,
+      "name": "Televisions"
+    },
+    {
+      "id": 6,
+      "name": "Cameras"
+    },
+    {
+      "id": 7,
+      "name": "Monitors"
+    }
+  ],
+  "customers": [
+    {
+      "id": 301,
+      "name": "Arun Kumar",
+      "email": "arun@example.com",
+      "phone": "9876543210",
+      "city": "Chennai",
+      "totalOrders": 8,
+      "totalSpent": 4500,
+      "status": "active"
+    },
+    {
+      "id": 302,
+      "name": "Priya Sharma",
+      "email": "priya@example.com",
+      "phone": "9876543211",
+      "city": "Bangalore",
+      "totalOrders": 5,
+      "totalSpent": 2800,
+      "status": "active"
+    },
+    {
+      "id": 303,
+      "name": "Rahul Verma",
+      "email": "rahul@example.com",
+      "phone": "9876543212",
+      "city": "Hyderabad",
+      "totalOrders": 2,
+      "totalSpent": 850,
+      "status": "inactive"
+    },
+    {
+      "id": 304,
+      "name": "Sneha Reddy",
+      "email": "sneha@example.com",
+      "phone": "9876543213",
+      "city": "Coimbatore",
+      "totalOrders": 12,
+      "totalSpent": 7200,
+      "status": "active"
+    },
+    {
+      "id": 305,
+      "name": "Vikram Patel",
+      "email": "vikram@example.com",
+      "phone": "9876543214",
+      "city": "Mumbai",
+      "totalOrders": 3,
+      "totalSpent": 1200,
+      "status": "active"
+    },
+    {
+      "id": 306,
+      "name": "Meera Nair",
+      "email": "meera@example.com",
+      "phone": "9876543215",
+      "city": "Kochi",
+      "totalOrders": 6,
+      "totalSpent": 3400,
+      "status": "active"
+    }
+  ],
+  "orders": [
+    {
+      "id": 2001,
+      "orderNumber": "ORD-2026-001",
+      "customerId": 301,
+      "items": [
+        {
+          "productId": 101,
+          "productName": "iPhone 16 Pro",
+          "quantity": 2,
+          "unitPrice": 1199
+        }
+      ],
+      "subtotal": 2398,
+      "discount": 100,
+      "tax": 114.9,
+      "total": 2412.9,
+      "paymentMethod": "card",
+      "paymentStatus": "paid",
+      "orderStatus": "delivered",
+      "orderDate": "2026-12-01"
+    },
+    {
+      "id": 2002,
+      "orderNumber": "ORD-2026-002",
+      "customerId": 302,
+      "items": [
+        {
+          "productId": 104,
+          "productName": "Sony WH-1000XM5",
+          "quantity": 1,
+          "unitPrice": 349
+        }
+      ],
+      "subtotal": 349,
+      "discount": 0,
+      "tax": 17.45,
+      "total": 366.45,
+      "paymentMethod": "upi",
+      "paymentStatus": "paid",
+      "orderStatus": "processing",
+      "orderDate": "2026-12-10"
+    },
+    {
+      "id": 2003,
+      "orderNumber": "ORD-2026-003",
+      "customerId": 304,
+      "items": [
+        {
+          "productId": 103,
+          "productName": "Dell XPS 15",
+          "quantity": 1,
+          "unitPrice": 1899
+        },
+        {
+          "productId": 105,
+          "productName": "Logitech MX Master 3S",
+          "quantity": 1,
+          "unitPrice": 99
+        }
+      ],
+      "subtotal": 1998,
+      "discount": 50,
+      "tax": 97.4,
+      "total": 2045.4,
+      "paymentMethod": "card",
+      "paymentStatus": "paid",
+      "orderStatus": "shipped",
+      "orderDate": "2026-12-11"
+    },
+    {
+      "id": 2004,
+      "orderNumber": "ORD-2026-004",
+      "customerId": 305,
+      "items": [
+        {
+          "productId": 108,
+          "productName": "Apple AirPods Pro 2",
+          "quantity": 2,
+          "unitPrice": 249
+        }
+      ],
+      "subtotal": 498,
+      "discount": 20,
+      "tax": 23.9,
+      "total": 501.9,
+      "paymentMethod": "upi",
+      "paymentStatus": "pending",
+      "orderStatus": "pending",
+      "orderDate": "2026-12-12"
+    },
+    {
+      "id": 2005,
+      "orderNumber": "ORD-2026-005",
+      "customerId": 306,
+      "items": [
+        {
+          "productId": 109,
+          "productName": "Samsung 4K Smart TV",
+          "quantity": 1,
+          "unitPrice": 899
+        }
+      ],
+      "subtotal": 899,
+      "discount": 0,
+      "tax": 44.95,
+      "total": 943.95,
+      "paymentMethod": "netbanking",
+      "paymentStatus": "failed",
+      "orderStatus": "cancelled",
+      "orderDate": "2026-12-13"
+    },
+    {
+      "id": 2006,
+      "orderNumber": "ORD-2026-006",
+      "customerId": 301,
+      "items": [
+        {
+          "productId": 110,
+          "productName": "Canon EOS R50",
+          "quantity": 1,
+          "unitPrice": 679
+        }
+      ],
+      "subtotal": 679,
+      "discount": 30,
+      "tax": 32.45,
+      "total": 681.45,
+      "paymentMethod": "card",
+      "paymentStatus": "paid",
+      "orderStatus": "delivered",
+      "orderDate": "2026-12-14"
+    }
+  ],
+  "suppliers": [
+    {
+      "id": 501,
+      "name": "Apple Distribution",
+      "email": "apple@supplier.com",
+      "phone": "9000000001",
+      "city": "Chennai",
+      "status": "active"
+    },
+    {
+      "id": 502,
+      "name": "Samsung Distributors",
+      "email": "samsung@supplier.com",
+      "phone": "9000000002",
+      "city": "Bangalore",
+      "status": "active"
+    },
+    {
+      "id": 503,
+      "name": "Dell Technologies Supply",
+      "email": "dell@supplier.com",
+      "phone": "9000000003",
+      "city": "Hyderabad",
+      "status": "active"
+    },
+    {
+      "id": 504,
+      "name": "Audio World Supplies",
+      "email": "audio@supplier.com",
+      "phone": "9000000004",
+      "city": "Mumbai",
+      "status": "active"
+    },
+    {
+      "id": 505,
+      "name": "Tech Accessories Hub",
+      "email": "tech@supplier.com",
+      "phone": "9000000005",
+      "city": "Chennai",
+      "status": "active"
+    },
+    {
+      "id": 506,
+      "name": "Camera Solutions",
+      "email": "camera@supplier.com",
+      "phone": "9000000006",
+      "city": "Bangalore",
+      "status": "active"
+    },
+    {
+      "id": 507,
+      "name": "Display Technologies",
+      "email": "display@supplier.com",
+      "phone": "9000000007",
+      "city": "Hyderabad",
+      "status": "inactive"
+    }
+  ]
+}
