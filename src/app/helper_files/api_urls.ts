@@ -1,7 +1,9 @@
+import { environment } from '../../environments/environment'; // adjust path if needed
+
 export const API_URL = {
-    'product_url': 'http://localhost:3000/products',
-    'categories_url': 'http://localhost:3000/categories',
-    'customers_url': 'http://localhost:3000/customers',
-    'orders_url': 'http://localhost:3000/orders',
-    'suppliers_url': 'http://localhost:3000/suppliers'
+  product_url: environment.useStaticMock ? environment.apiUrl : `${environment.apiUrl}/products`,
+  categories_url: environment.useStaticMock ? environment.apiUrl : `${environment.apiUrl}/categories`,
+  customers_url: environment.useStaticMock ? environment.apiUrl : `${environment.apiUrl}/customers`,
+  orders_url: environment.useStaticMock ? environment.apiUrl : `${environment.apiUrl}/orders`,
+  suppliers_url: environment.useStaticMock ? environment.apiUrl : `${environment.apiUrl}/suppliers`,
 } as const;
